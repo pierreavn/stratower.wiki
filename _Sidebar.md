@@ -1,7 +1,7 @@
 <ul>
     <li>Providers
         <ul>
-            <li>[Scaleway](Scaleway)</li>
+            <li>[Scaleway](Scaleway Provider)</li>
         </ul>
     </li>
 </ul>
